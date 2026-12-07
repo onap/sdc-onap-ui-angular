@@ -90,7 +90,7 @@ jobs:
       # Match Maven and the publisher; npm 6 honors the scoped `_auth` used by
       # the merge workflow, and Node 10 matches Angular 8's build toolchain.
       # yamllint disable-line rule:line-length
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "10.24.1"
 
@@ -143,7 +143,7 @@ jobs:
       # Skip its install scripts on the separate Jest runtime; keep npm 6's
       # lockfile unchanged for the build and publisher jobs.
       # yamllint disable-line rule:line-length
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "18.20.8"
 
