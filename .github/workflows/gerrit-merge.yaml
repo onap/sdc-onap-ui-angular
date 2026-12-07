@@ -95,7 +95,7 @@ jobs:
       # npm 6 honors the path-scoped `_auth` written by the credentials action.
       # Match the verified Angular 8 build runtime rather than the Jest runtime.
       # yamllint disable-line rule:line-length
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "10.24.1"
       # Create the authenticated .npmrc before the build. This action runs a
@@ -178,7 +178,7 @@ jobs:
           ref: ${{ inputs.GERRIT_PATCHSET_REVISION }}
       # Match the snapshot job's scoped-auth and Angular 8 build runtime.
       # yamllint disable-line rule:line-length
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "10.24.1"
       # Create the authenticated .npmrc before the build. This action runs a
